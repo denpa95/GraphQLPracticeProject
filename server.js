@@ -16,4 +16,6 @@ app.use(
   })
 );
 
-app.listen(port, () => console.log(`App is now listening to port: ${port}`));
+app.listen(port, () =>
+  console.log(`Server is now live and listening to port: ${port}`)
+);
